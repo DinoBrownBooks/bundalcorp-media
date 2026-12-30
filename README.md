@@ -51,4 +51,4 @@ Point the domain at GitHub Pages. Do not use wildcard records.
 - Add blurbs for Volumes 2–8.
 - Add a public contact email on the About page.
 
-Locked logos in `assets/logos/` should be used as-is.
+Locked logos in `assets/logos/` should be used as-is. Use `bundalcorp-logo-clean.png` on dark backgrounds. The BGHM logo has a white field, so present it on a light badge or card.

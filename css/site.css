@@ -165,14 +165,13 @@ a:hover {
   color: var(--ink);
 }
 
-.brand-plate {
-  background: #fff;
-  padding: 0.2rem 0.35rem;
+.brand-mark {
+  display: block;
   line-height: 0;
 }
 
-.brand-plate img {
-  width: 9.25rem;
+.brand-mark img {
+  width: 8.5rem;
   height: auto;
 }
 
@@ -320,15 +319,40 @@ h3 {
   max-width: 38rem;
 }
 
-.logo-plate {
-  background: #fff;
+.logo-mark {
   display: inline-block;
-  padding: 0.6rem;
-  box-shadow: var(--shadow);
+  line-height: 0;
 }
 
-.logo-plate img {
-  width: min(100%, 28rem);
+.logo-mark img {
+  width: min(100%, 16rem);
+}
+
+.logo-badge {
+  margin: 0;
+  background: #f6f1e6;
+  color: #1b1a17;
+  padding: 1.15rem 1.15rem 0.9rem;
+  border: 1px solid #c4a46a;
+  box-shadow:
+    0 0 0 8px #12161d,
+    0 0 0 9px rgba(196, 164, 106, 0.85),
+    var(--shadow);
+}
+
+.logo-badge img {
+  width: 100%;
+  height: auto;
+}
+
+.logo-badge figcaption {
+  margin-top: 0.7rem;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #5c564c;
 }
 
 .hero-logos {
@@ -337,12 +361,9 @@ h3 {
   justify-items: stretch;
 }
 
-.hero-logos .logo-plate {
-  width: 100%;
-}
-
-.hero-logos .logo-plate img {
-  width: 100%;
+.dossier-pending {
+  color: var(--paper-muted);
+  font-style: italic;
 }
 
 .btn-row {
@@ -699,7 +720,7 @@ h3 {
   color: #e8d2c8;
 }
 
-.site-footer .logo-plate img {
+.site-footer .logo-mark img {
   width: 9rem;
 }
 
