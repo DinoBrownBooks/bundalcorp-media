@@ -551,6 +551,32 @@ h3 {
   color: var(--amber);
 }
 
+.form-status[data-state="success"] {
+  color: var(--gold-bright);
+}
+
+.form-status[data-state="error"] {
+  color: var(--amber);
+}
+
+.ml-form-recaptcha {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.form .g-recaptcha-response,
+.form textarea.g-recaptcha-response {
+  min-height: 0;
+  width: 1px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.ml-server-error {
+  display: none !important;
+}
+
 .crew-card a {
   color: inherit;
   text-decoration: none;

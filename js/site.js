@@ -23,27 +23,52 @@
     });
   });
 
-  document.querySelectorAll("form[data-newsletter]").forEach(function (form) {
-    form.addEventListener("submit", function (event) {
-      var action = (form.getAttribute("action") || "").trim();
-      var placeholder =
-        !action ||
-        action === "#" ||
-        action.indexOf("TODO") !== -1 ||
-        action.indexOf("example.com") !== -1;
+  var successMessage =
+    "You're on the list. Check your inbox to confirm, then your free BGHM story is on the way.";
+  var retryMessage = "Something went wrong. Please try again.";
 
-      if (!placeholder) {
+  function showStatus(form, state, message) {
+    var status = form.querySelector(".form-status");
+    if (!status) {
+      return;
+    }
+    status.hidden = false;
+    status.dataset.state = state;
+    status.textContent = message;
+  }
+
+  window.ml_webform_success_50570923 = function () {
+    document.querySelectorAll("form[data-newsletter]").forEach(function (form) {
+      showStatus(form, "success", successMessage);
+      form.querySelectorAll("input, button").forEach(function (field) {
+        field.disabled = true;
+      });
+    });
+  };
+
+  document.querySelectorAll("form[data-newsletter]").forEach(function (form) {
+    var observer = new MutationObserver(function () {
+      var status = form.querySelector(".form-status");
+      if (status && status.dataset.state === "success") {
         return;
       }
-
-      event.preventDefault();
-      var status = form.querySelector(".form-status");
-      if (status) {
-        status.hidden = false;
-        status.dataset.state = "todo";
-        status.textContent =
-          "Newsletter signup is coming soon.";
+      if (status && status.dataset.state === "error" && status.textContent === retryMessage) {
+        return;
       }
+      var serverError = form.querySelector(".ml-server-error");
+      if (serverError && serverError.textContent.trim()) {
+        showStatus(form, "error", retryMessage);
+        return;
+      }
+      if (form.querySelector(".ml-error")) {
+        showStatus(form, "error", retryMessage);
+      }
+    });
+    observer.observe(form, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["class"],
     });
   });
 })();

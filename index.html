@@ -123,16 +123,24 @@
           <p>Get this free BGHM novella when you sign up for the newsletter.</p>
           <p>August 2012. Dino, Pooh, Gwalla, and Rello are fourteen, and Fourth Street is getting ready for the summer cookout. Dino&#x27;s landlord stole Aunt Loretta&#x27;s $400 deposit. His locked van is full of copper and cash. The plan is simple. That&#x27;s the first thing that goes wrong.</p>
         </div>
-      <form class="form" data-newsletter method="post" action="#TODO-newsletter-endpoint" aria-describedby="home-news-note">
-        <!-- TODO: replace action with the MailerLite or Kit form endpoint -->
+      <div id="mlb2-50570923" class="ml-subscribe-form ml-subscribe-form-50570923">
+      <form class="form ml-block-form" data-newsletter method="post" action="https://assets.mailerlite.com/jsonp/2897066/forms/208404891937277313/subscribe" target="_blank" aria-describedby="home-news-note">
+        <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
         <label>
           Email
-          <input disabled type="email" name="email" autocomplete="email" required placeholder="you@email.com">
+          <input type="email" name="fields[email]" autocomplete="email" required placeholder="you@email.com" aria-label="email" aria-required="true">
         </label>
-        <button class="btn" type="submit" disabled>Get the free story</button>
-        <p class="form-note" id="home-news-note">Newsletter signup is coming soon.</p>
-        <p class="form-status" hidden></p>
+        </div>
+        <div class="ml-form-recaptcha ml-validate-required">
+          <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD" data-theme="dark"></div>
+        </div>
+        <input type="hidden" name="ml-submit" value="1">
+        <button class="btn" type="submit">Get the free story</button>
+        <p class="form-note" id="home-news-note">Free story by email. Unsubscribe anytime.</p>
+        <p class="form-status" hidden role="status"></p>
+        <input type="hidden" name="anticsrf" value="true">
       </form>
+      </div>
       </div>
     </section>
   </main>
@@ -160,5 +168,10 @@
     </div>
   </footer>
   <script src="js/site.js"></script>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2"></script>
+  <script>
+    fetch("https://assets.mailerlite.com/jsonp/2897066/forms/208404891937277313/takel");
+  </script>
 </body>
 </html>

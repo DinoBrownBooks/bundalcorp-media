@@ -44,6 +44,6 @@ Point the domain at GitHub Pages. Do not use wildcard records.
 
 - This is a private preview. Do not publish until the owner approves it.
 - Add live Amazon Kindle, Paperback, and Audible URLs to the Books page.
-- Connect both newsletter forms to MailerLite or Kit, enable their inputs and buttons, and replace the coming-soon notes.
+- Newsletter forms post to the MailerLite embed for "BundalCorp site signup". Double opt-in is on.
 - Add a public contact email or form to the About page if desired.
 - Bonus stories are reserved for newsletter subscribers. Only their covers and descriptions are included here; no bonus story text is included.
