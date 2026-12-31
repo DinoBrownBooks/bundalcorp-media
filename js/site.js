@@ -42,7 +42,7 @@
         status.hidden = false;
         status.dataset.state = "todo";
         status.textContent =
-          "TODO: newsletter endpoint is not connected yet. Swap the form action for MailerLite or Kit before launch.";
+          "Newsletter signup is coming soon.";
       }
     });
   });

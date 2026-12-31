@@ -40,15 +40,10 @@ Point the domain at GitHub Pages. Do not use wildcard records.
 
 `bundalz.com` can be forwarded to `bundalcorpmedia.com` later at Porkbun.
 
-## Owner TODOs
+## Before launch
 
-- Replace every store `href="#"` with live Amazon Kindle, Paperback, and Audible URLs.
-- Point the newsletter form `action` at MailerLite or Kit. The offer is a free exclusive bonus side story. The Prequel stays exclusive to Kindle Unlimited.
-- Fill in each character dossier body.
-- Replace timeline placeholder entries.
-- Publish bonus stories and replace the lorem template.
-- Add covers for the Prequel and Volumes 5–8.
-- Add blurbs for Volumes 2–8.
-- Add a public contact email on the About page.
-
-Locked logos in `assets/logos/` should be used as-is. Use `bundalcorp-logo-clean.png` on dark backgrounds. The BGHM logo has a white field, so present it on a light badge or card.
+- This is a private preview. Do not publish until the owner approves it.
+- Add live Amazon Kindle, Paperback, and Audible URLs to the Books page.
+- Connect both newsletter forms to MailerLite or Kit, enable their inputs and buttons, and replace the coming-soon notes.
+- Add a public contact email or form to the About page if desired.
+- Bonus stories are reserved for newsletter subscribers. Only their covers and descriptions are included here; no bonus story text is included.

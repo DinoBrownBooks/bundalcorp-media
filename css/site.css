@@ -1,4 +1,4 @@
-/* BundalCorp Media — BGHM
+/* BundalCorp Media: BGHM
    Dark, cinematic, corporate-satire. Mobile first. */
 
 @font-face {
@@ -813,4 +813,51 @@ h3 {
   .hero {
     padding: 4rem 0 4.5rem;
   }
+}
+
+/* Added for completed catalog and bonus stories */
+.signup-cover { display: block; width: min(100%, 14rem); height: auto; margin: 1rem 0; }
+.dossier-notes { margin: 0; }
+.dossier-notes dt { font-weight: 700; margin-top: 1rem; }
+.dossier-notes dd { margin: .25rem 0 0; }
+button:disabled { opacity: .65; cursor: default; }
+.book-card { align-content: start; } .book-card .cover { height: auto; }
+
+.book-card > div,
+.featured-card > div {
+  min-width: 0;
+}
+
+.book-formats {
+  margin: 1.25rem 0 0.75rem;
+}
+
+.book-formats .btn {
+  font-family: inherit;
+}
+
+.book-formats .btn:disabled:hover {
+  background: transparent;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.book-signup {
+  margin: 1rem 0 0;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.signup-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+.signup-cta p:last-child {
+  margin-bottom: 0;
 }
